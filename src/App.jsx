@@ -1,4 +1,4 @@
-const CONTACT_EMAIL = 'hello@example.com' // TODO: replace with real address
+const CONTACT_EMAIL = 'support@snowshoepartners.com'
 
 function Mountains() {
   return (

@@ -11,4 +11,4 @@ npm run build    # production build to dist/
 npm run preview  # serve the production build
 ```
 
-The contact email is a placeholder — update `CONTACT_EMAIL` in `src/App.jsx`.
+The contact email is set by `CONTACT_EMAIL` in `src/App.jsx`.
