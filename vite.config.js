@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Served from https://<user>.github.io/snowshoe-site/ on GitHub Pages.
-// Change base to '/' if the site moves to a custom domain.
+// Relative asset paths so the same build works on GitHub Pages
+// (served from /snowshoe-site/) and on Cloudflare at snowshoepartners.com
+// (served from the root).
 export default defineConfig({
-  base: '/snowshoe-site/',
+  base: './',
   plugins: [react()],
 })
