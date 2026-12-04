@@ -1,0 +1,111 @@
+:root {
+  --night: #0f2230;      /* deep winter night */
+  --spruce: #1f3a4d;     /* dark lake blue */
+  --balsam: #2f5d50;     /* Adirondack evergreen */
+  --slate: #5b7a8c;      /* granite / ice shadow */
+  --frost: #cfdde6;      /* frosted glass */
+  --snow: #f4f7f9;       /* fresh snow */
+  --birch: #e8e2d4;      /* birch bark */
+
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--snow);
+  background: var(--night);
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--night) 0%, var(--spruce) 55%, var(--slate) 100%);
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 1.5rem 10rem;
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 1.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--frost);
+  opacity: 0.8;
+}
+
+h1 {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: clamp(2.5rem, 8vw, 4.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+.llc {
+  margin: 0.5rem 0 2rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.4em;
+  color: var(--birch);
+}
+
+.tagline {
+  margin: 0 0 2.5rem;
+  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+  line-height: 1.6;
+  color: var(--frost);
+}
+
+.contact {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border: 1px solid var(--frost);
+  border-radius: 999px;
+  color: var(--snow);
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+
+.contact:hover,
+.contact:focus-visible {
+  background: var(--snow);
+  color: var(--spruce);
+  outline: none;
+}
+
+.mountains {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 40vh;
+  min-height: 180px;
+}
+
+.ridge-far { fill: var(--balsam); opacity: 0.55; }
+.ridge-near { fill: var(--snow); }
+
+.footer {
+  position: relative;
+  z-index: 1;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--slate);
+}
