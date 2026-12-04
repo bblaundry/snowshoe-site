@@ -28,7 +28,7 @@ export default function App() {
         <h1>Snowshoe Partners</h1>
         <p className="llc">LLC</p>
         <p className="tagline">
-          Technology and program management consulting — steady guidance for
+          Technology and management consulting — steady guidance for
           complex initiatives, from first trail to summit.
         </p>
         <a className="contact" href={`mailto:${CONTACT_EMAIL}`}>
