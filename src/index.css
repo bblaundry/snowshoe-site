@@ -23,7 +23,13 @@ body { margin: 0; }
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--night) 0%, var(--spruce) 55%, var(--slate) 100%);
+  /* Photo: Greg Rosenke on Unsplash (Unsplash License), unsplash.com/photos/a3wSb77kuyU */
+  background:
+    linear-gradient(180deg, rgba(15, 34, 48, 0.85) 0%, rgba(15, 34, 48, 0.6) 45%, rgba(15, 34, 48, 0.2) 75%, rgba(15, 34, 48, 0.45) 100%),
+    /* Sized to at least 135% of the viewport height and anchored to the top,
+       so the snowshoer lands below the text instead of behind it. */
+    url('./assets/snowshoe-trail.jpg') center top / max(100%, 202.5vh) auto no-repeat,
+    var(--night);
 }
 
 .hero {
@@ -33,9 +39,9 @@ body { margin: 0; }
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   text-align: center;
-  padding: 4rem 1.5rem 10rem;
+  padding: 11vh 1.5rem 6rem;
   max-width: 44rem;
   margin: 0 auto;
 }
@@ -89,23 +95,12 @@ h1 {
   outline: none;
 }
 
-.mountains {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 40vh;
-  min-height: 180px;
-}
-
-.ridge-far { fill: var(--balsam); opacity: 0.55; }
-.ridge-near { fill: var(--snow); }
-
 .footer {
   position: relative;
   z-index: 1;
   padding: 1rem;
   text-align: center;
   font-size: 0.8rem;
-  color: var(--slate);
+  color: var(--frost);
+  opacity: 0.8;
 }
