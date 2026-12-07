@@ -23,12 +23,10 @@ body { margin: 0; }
   display: flex;
   flex-direction: column;
   overflow: hidden;
-  /* Photo: Greg Rosenke on Unsplash (Unsplash License), unsplash.com/photos/a3wSb77kuyU */
+  /* Photo: Thomas Lipke on Unsplash (Unsplash License), unsplash.com/photos/e3LccD1Vg2I */
   background:
     linear-gradient(180deg, rgba(15, 34, 48, 0.85) 0%, rgba(15, 34, 48, 0.6) 45%, rgba(15, 34, 48, 0.2) 75%, rgba(15, 34, 48, 0.45) 100%),
-    /* Sized to at least 135% of the viewport height and anchored to the top,
-       so the snowshoer lands below the text instead of behind it. */
-    url('./assets/snowshoe-trail.jpg') center top / max(100%, 202.5vh) auto no-repeat,
+    url('./assets/snowshoe-trail.jpg') center 65% / cover no-repeat,
     var(--night);
 }
 
